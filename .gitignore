@@ -18,13 +18,14 @@ env/
 *.swo
 .ipynb_checkpoints/
 *.ipynb
-*.csv
-*.xlsx
 *.xls
 *.parquet
-*.json
 .env
 .env.local
 .DS_Store
 Thumbs.db
 *.log
+~$*.xlsx
+~$*.xlsm
+~$*.docx
+~$*.pptx
