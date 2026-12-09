@@ -1,7 +1,6 @@
 [Chen_Branda_Resume.docx.txt](https://github.com/user-attachments/files/33053842/Chen_Branda_Resume.docx.txt)
 
 Branda Chen
-(808) 381-0512   |   brandac@hawaii.edu
 
 
 OBJECTIVE        
