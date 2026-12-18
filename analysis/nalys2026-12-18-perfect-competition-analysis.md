@@ -1,1 +1,0 @@
-# Perfect Competition Farm: analysis  
