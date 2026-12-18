@@ -26,3 +26,5 @@ I'm waiting for your confirmation to add the engagement index to your README.md.
 
  brandachen dismissed the action
 I've cancelled the update to your README.md file.
+
+Requested assistance from claude for the model.
